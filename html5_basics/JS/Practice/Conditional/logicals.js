@@ -27,4 +27,4 @@ let name = null;
 let text = "missing";
 let result = name ?? text;
 
-console.log("With Null Coalescing (??):", result);
+console.log("With Null Coalescing (??):", result); 
