@@ -24,3 +24,38 @@ let firstText = "Pratick";
 let secondText = "Baraik";
 let combinedText = firstText.concat(" ", secondText);
 console.log("Resultant combined text:", combinedText);
+
+// string method to extract a part of a string and return the extracted part in a new string - slice()
+let textArray = "Apple, Banana, Kiwi";
+let part1 = textArray.slice(7, 13);
+console.log("First sliced text:", part1);
+
+let part2 = textArray.slice(5, 10);
+console.log("Second sliced text:", part2);
+
+let part3 = textArray.slice(2, 9);
+console.log("Third sliced text:", part3);
+
+// negative parameter, counted from end of string
+let part4 = textArray.slice(-5);
+console.log("Fourth sliced text:", part4);
+
+let part5 = textArray.slice(-10);
+console.log("Fifth sliced text:", part5);
+
+let part6 = textArray.slice(-10, -5);
+console.log("Sixth sliced text:", part6);
+
+// string method similar to slice() but treats values less than 0 as 0 - substring()
+part1 = textArray.substring(7, -2);
+console.log("Substring part1:", part1);
+
+part2 = textArray.substring(1, 5);
+console.log("Substring part2:", part2);
+
+// string method similar to slice() but the second parameter specifies the length of the extracted part - substr()
+part1 = textArray.substr(5, 10);
+console.log("Substr part1:", part1);
+
+part2 = textArray.substr(6);
+console.log("Substr part2:", part2);
