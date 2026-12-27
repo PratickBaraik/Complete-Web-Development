@@ -59,3 +59,23 @@ console.log("Substr part1:", part1);
 
 part2 = textArray.substr(6);
 console.log("Substr part2:", part2);
+
+let helloText = "HELLO WORLD";
+let helloTextChar = helloText[0];
+console.log("First character of hello text:", helloTextChar);
+
+// property access in the code is read only.
+try {
+    helloText[0] = "A";
+} catch (err) {
+    console.log("Error message:", err.message);
+}
+
+// string method to concat two strings - concat()
+firstText = "Chota";
+secondText = "Chuha";
+console.log("Concatenated String:", firstText.concat(" ", secondText));
+
+// string method to convert to upper-case
+console.log("Upper Case String:", firstText.toUpperCase());
+console.log("Lower Case String:", secondText.toLowerCase());
